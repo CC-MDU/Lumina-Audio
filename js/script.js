@@ -2,8 +2,6 @@
 /*Funktion der får sektionen med højtaleren til 
 at skifte mellem den våde og tørre version*/
 
-console.log("JavaScript er indlæst");
-
 function skiftvaad() {
     document.querySelector('.toer-sektion').classList.remove('aktiv');
     document.querySelector('.vaad-sektion').classList.add('aktiv');
@@ -46,3 +44,25 @@ window.addEventListener('load', function() {
 
     appSektion.scrollLeft = kortTo.offsetLeft - appSektion.offsetLeft;
 });
+
+
+
+// Skift mellem højtalerens farver
+const produktHoejtaler = document.querySelector('#produkt-hoejtaler');
+const produktFarver = document.querySelectorAll('.produkt-farve');
+
+produktFarver.forEach(function(knap) {
+    knap.addEventListener('click', function() {
+
+        produktFarver.forEach(function(farve) {
+            farve.classList.remove('valgt');
+        });
+
+        produktHoejtaler.src = knap.dataset.billede;
+        produktHoejtaler.alt = knap.dataset.alt;
+
+        knap.classList.add('valgt');
+    });
+});
+
+console.log("JavaScript er indlæst");

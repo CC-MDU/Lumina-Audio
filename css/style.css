@@ -263,16 +263,19 @@ a {
     padding: 80px 20px;
 }
 
+
+
 .toer-sektion,
 .vaad-sektion {
     display: none;
     width: 100%;
-    max-width: 1100px;
+    max-width: none;
     text-align: center;
     padding: 60px;
     background-color: var(--border-color);
     border: 1px solid var(--border-color);
     border-radius: 6px;
+    margin-bottom: 128px;
 }
 
 .toer-sektion.aktiv,
@@ -375,7 +378,16 @@ a {
 
 /* Styling af farvet lys sektion */
 .lys-farver-sektion {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
     padding: 80px 20px;
+    background-color: var(--border-color);
+    border: 1px solid var(--border-color);
+    border-radius: 6px;
+    margin: 0 20px 128px;
+    margin-bottom: 128px;
+    
 }
 
 /* Styling af indholdet der er i sektionen */
@@ -455,6 +467,7 @@ Hvordan står tingene i forhold til hinanden. */
     overflow-x: auto;
     scroll-snap-type: x mandatory;
     padding: 80px 10vw;
+    margin-bottom:128px;
 }
 
 .app-kort-indhold {
@@ -479,6 +492,87 @@ Hvordan står tingene i forhold til hinanden. */
     margin: 16px;
 }
 
+/* Styling af vælg-farve sektion */
+.farve-sektion {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    padding: 80px 20px;
+    background-color: var(--border-color);
+    margin-bottom: 128px;
+    margin-left: 20px;
+    margin-right: 20px;
+}
+
+/* Styling af overskriften i vælg-farve sektionen */
+.farve-overskrift h2 {
+    font-family: 'Outfit', sans-serif;
+    font-weight: 400;
+    font-size: 48px;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+/* Styling af billeder i vælg-farve sektionen */
+.produkt-billede img {
+    width: 400px;
+    height: auto;
+    display: block;
+    margin: 0 auto;
+}
+
+/* Lave cirklerne */
+.produkt-farve span:first-child {
+    width: 90px;
+    height: 90px;
+    border-radius: 50%;
+}
+
+/* Farver på cirkler */
+.farve-lavender {
+    background-color: #BFA3CC;
+}
+
+.farve-cream {
+    background-color: #D5C9B5;
+}
+
+.farve-sage {
+    background-color: #A5B895;
+}
+
+.farve-pink {
+    background-color: #E6A5AE;
+}
+
+/* Hvordan cirklerne bliver placeret */
+.produkt-farver {
+    display: flex;
+    justify-content: center;
+    gap: 40px;
+    margin-top: 80px;
+}
+
+/* Styling af enkelt farvecirkel og skrift dertil */
+.produkt-farve {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 10px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    margin-bottom: 32px;
+}
+
+
+/* Skygge på farverne */
+.produkt-farve.valgt span:first-child {
+    box-shadow: inset 0 0 12px rgba(0, 0, 0, 0.35);
+}
+
 .univers-billeder {
 display: flex;
 gap: 32px;
@@ -492,4 +586,164 @@ padding: 32px 16px;
     font-family: 'outfit', sans-serif; 
     font-weight: 400;
     font-size: 48px;
+}
+
+.univers-sektion {
+    margin-bottom: 128px;
+}
+
+/* Styling af footersektion, som deles op i kolonner */
+.footer-sektion {
+ display: grid;
+    grid-template-columns: 1.5fr 1.5fr 1fr 0.5fr;
+    gap: 40px;
+    padding: 60px 50px;
+    background-color: var(--border-color);
+    border-top: 1px solid var(--border-color);
+    align-items: start;   
+}
+
+/* Styling af billedet i footer-brand */
+.footer-brand img {
+    width: 150px;
+    height: auto;
+    margin-bottom: 20px;
+}
+
+/* Styling afp i footer-brand */
+.footer-brand p {
+    max-width: 350px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    line-height: 1.7;
+}
+
+/* Styling af h2 i footer-brand */
+.footer-brand h2 {
+    font-family: 'outfit', sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+}
+
+/* Styling af hele brand delen i footer, hvor tingene centreres */
+.footer-brand {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+}
+
+/* Styling af nyhedsbrev formens overskrift */
+.footer-nyhedsbrev h2 {
+    font-family: 'Outfit', sans-serif;
+    font-size: 24px;
+    font-weight: 400;
+    text-align: center;
+    margin-bottom: 24px;
+}
+
+/* Styling af selve nyhedsbrev formen */
+.nyhedsbrev-form {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    gap: 16px;
+}
+
+/* Styling af selve email inputdelen og 
+hvor vi centrere og får den under det andet */
+.nyhedsbrev-form input {
+    width: 100%;
+    max-width: 350px;
+    padding: 14px 18px;
+    border: 1px solid var(--outline);
+    border-radius: 4px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+}
+
+/* Knappen er genbrugt og har allerede en styling. 
+Vi får den lige til at fylde det samme som resten. */
+.nyhedsbrev-form .knap {
+    width: 100%;
+    max-width: 350px;
+}
+
+/* Styling af hele footer-links, så de beholder formen */
+.footer-links {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    background-color: var(--border-color);
+}
+
+/* Styling af footer-links, hvor vi fjerner listen 
+og bestemer marginer og padding for hele listen */
+.footer-links ul {
+    list-style: none;
+    padding: 0;
+    margin: 0;
+}
+
+/* Styling af hver enkelte links */
+.footer-links li {
+    margin-bottom: 16px;
+    font-family: 'DM Sans', sans-serif;
+    font-size: 16px;
+    font-weight: 400;
+}
+
+/* Styling af overskrift */
+.footer-links h2 {
+    font-family: 'outfit', sans-serif;
+    font-weight: 400;
+    font-size: 24px;
+}
+
+/* Hover på links */
+.footer-links li:hover {
+    font-weight: 700;
+    cursor: pointer;
+}
+
+/* Styling af SoMe ikoner */
+.some-ikoner {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+}
+
+/* Placering */
+.some-ikoner div {
+    position: relative;
+    width: 28px;
+    height: 28px;
+    cursor:pointer;
+}
+
+/* Styling hvor vi angiver størrelse på ikoner */
+.some-ikoner img {
+    width: 100%;
+    height: 100%;
+    object-fit: contain;
+}
+
+/* Hover effekt på ikoner */
+.some-ikoner img:last-child {
+    display: none;
+}
+
+.some-ikoner div:hover img:first-child {
+    display: none;
+}
+
+.some-ikoner div:hover img:last-child {
+    display: block;
+}
+
+.footer-some h2 {
+font-family: 'outfit', sans-serif;
+font-weight: 400;
+font-size: 24px;
 }

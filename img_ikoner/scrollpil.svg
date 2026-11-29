@@ -1,4 +1,59 @@
-<svg width="32" height="31" viewBox="0 0 32 31" fill="none" xmlns="http://www.w3.org/2000/svg">
-<path d="M1 23.364V24.364H31V23.364V22.364H1V23.364ZM31.7071 24.0711C32.0976 23.6806 32.0976 23.0474 31.7071 22.6569L25.3431 16.2929C24.9526 15.9024 24.3195 15.9024 23.9289 16.2929C23.5384 16.6835 23.5384 17.3166 23.9289 17.7072L29.5858 23.364L23.9289 29.0209C23.5384 29.4114 23.5384 30.0446 23.9289 30.4351C24.3195 30.8256 24.9526 30.8256 25.3431 30.4351L31.7071 24.0711Z" fill="#60493B"/>
-<path d="M31 7.36401V8.36401H0.999998V7.36401V6.36401H31V7.36401ZM0.292891 8.07112C-0.0976334 7.6806 -0.0976334 7.04743 0.292891 6.65691L6.65685 0.292946C7.04738 -0.0975785 7.68054 -0.0975785 8.07107 0.292946C8.46159 0.68347 8.46159 1.31664 8.07107 1.70716L2.41421 7.36401L8.07107 13.0209C8.46159 13.4114 8.46159 14.0446 8.07107 14.4351C7.68054 14.8256 7.04738 14.8256 6.65685 14.4351L0.292891 8.07112Z" fill="#60493B"/>
+<svg width="34" height="32" viewBox="0 0 34 32" fill="none" xmlns="http://www.w3.org/2000/svg">
+<style>
+@keyframes kf_Arrow_3_transform_0 {
+  0% {
+    transform: translateY(16px) translateX(0px) translateY(0px);
+  }
+  24.47% {
+    transform: translateY(16px) translateX(1px) translateY(0px);
+  }
+  49.94% {
+    transform: translateY(16px) translateX(0px) translateY(0px);
+  }
+  74.76% {
+    transform: translateY(16px) translateX(1px) translateY(0px);
+  }
+  100% {
+    transform: translateY(16px) translateX(0px) translateY(0px);
+  }
+}
+#Arrow_3 {
+  transform-origin: 0 0;
+  animation: kf_Arrow_3_transform_0 2s linear infinite;
+}
+@keyframes kf_Arrow_4_transform_0 {
+  0% {
+    transform: translateX(30px) translateX(0px) translateY(0px) rotate(3.142rad) scaleY(-1) skewX(0rad);
+  }
+  25.14% {
+    transform: translateX(30px) translateX(-1px) translateY(0px) rotate(3.142rad) scaleY(-1) skewX(0rad);
+  }
+  49.82% {
+    transform: translateX(30px) translateX(0px) translateY(0px) rotate(3.142rad) scaleY(-1) skewX(0rad);
+  }
+  74.87% {
+    transform: translateX(30px) translateX(-1px) translateY(0px) rotate(3.142rad) scaleY(-1) skewX(0rad);
+  }
+  100% {
+    transform: translateX(30px) translateX(0px) translateY(0px) rotate(3.142rad) scaleY(-1) skewX(0rad);
+  }
+}
+#Arrow_4 {
+  transform-origin: 0 0;
+  animation: kf_Arrow_4_transform_0 2s linear infinite;
+}
+</style>
+<g id="Frame_110" clip-path="url(#clip0_2217_1023)">
+<rect width="34" height="32" id="Frame_110_bg_0" fill="none">
+</rect>
+<g id="Group_3" transform="translate(2 8)">
+<path id="Arrow_3" transform="translate(0 16)" d="M0 0V1H30V0V-1H0V0ZM30.7071 0.707107C31.0976 0.316583 31.0976 -0.316583 30.7071 -0.707107L24.3431 -7.07107C23.9526 -7.46159 23.3195 -7.46159 22.9289 -7.07107C22.5384 -6.68054 22.5384 -6.04738 22.9289 -5.65685L28.5858 0L22.9289 5.65685C22.5384 6.04738 22.5384 6.68054 22.9289 7.07107C23.3195 7.46159 23.9526 7.46159 24.3431 7.07107L30.7071 0.707107Z" fill="#60493B"/>
+<path id="Arrow_4" transform="matrix(-1 0 0 1 30 0)" d="M0 0V1H30V0V-1H0V0ZM30.7071 0.707107C31.0976 0.316583 31.0976 -0.316583 30.7071 -0.707107L24.3431 -7.07107C23.9526 -7.46159 23.3195 -7.46159 22.9289 -7.07107C22.5384 -6.68054 22.5384 -6.04738 22.9289 -5.65685L28.5858 0L22.9289 5.65685C22.5384 6.04738 22.5384 6.68054 22.9289 7.07107C23.3195 7.46159 23.9526 7.46159 24.3431 7.07107L30.7071 0.707107Z" fill="#60493B"/>
+</g>
+</g>
+<defs>
+<clipPath id="clip0_2217_1023">
+<rect width="34" height="32" fill="white"/>
+</clipPath>
+</defs>
 </svg>
