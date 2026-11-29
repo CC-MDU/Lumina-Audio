@@ -143,6 +143,29 @@ a {
 }
 }
 
+/* Styling af søgeknap */
+.soege-knap {
+    border: none;
+    background: none;
+    cursor: pointer;
+    padding: 0;
+}
+
+/* Styling af søgefelt */
+.soegefelt {
+    display: none;
+    width: 220px;
+    padding: 10px 15px;
+    border: 1px solid var(--outline);
+    border-radius: 6px;
+    background-color: var(--background);
+    font-family: 'DM Sans', sans-serif;
+}
+
+.soegefelt.aktiv {
+    display: block;
+}
+
 /*vores hero sektion*/
 .hero{
     position: relative;
@@ -746,4 +769,135 @@ og bestemer marginer og padding for hele listen */
 font-family: 'outfit', sans-serif;
 font-weight: 400;
 font-size: 24px;
+}
+
+/* ALT STYLING TIL RESPONSIVT DESIGN */
+
+/* Burger menu */
+.burger-knap {
+    display: none;
+    flex-direction: column;
+    gap: 6px;
+    border: none;
+    background: none;
+    cursor: pointer;
+    padding: 5px;
+}
+
+.burger-knap span {
+    width: 25px;
+    height: 2px;
+    background-color: var(--contrast);
+    border-radius: 2px;
+}
+
+
+
+/* Responsivt design ved mobil */
+@media (max-width: 768px) {
+
+    .vaad-toer-sektion {
+        
+    }
+
+    .hero-tekst {
+        width:100%;
+        text-align: center;
+        padding: 20px;
+        margin 0 auto;
+    }
+
+    .hero-tekst h1 {
+        font-size: 32px;
+        text-shadow: 0 4px 10px rgb(255, 255, 255);
+    }
+
+    .hero-tekst p {
+        font-size: 16px;
+        text-shadow: 0 4px 10px rgb(255, 255, 255);
+    }
+
+    .hero-tekst {
+        text-align: center;
+
+    }
+
+/* Responsiv nav */
+    nav {
+        grid-template-columns: 1fr auto;
+        padding: 15px 20px;
+        column-gap: 1rem;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        gap: 25px;
+        padding: 25px;
+        background-color: var(--background);
+    }
+
+    .nav-links.aktiv {
+        display: flex;
+    }
+
+    .burger-knap {
+        display: flex;
+    }
+
+    .nav-ikoner {
+        padding: 0;
+        gap: 1rem;
+    }
+
+    .nav-logo img {
+        width: 75px;
+    }
+}
+
+
+/* Responsivt design ved tablet */
+@media (max-width: 1100px) {
+
+    
+
+/* Responsiv nav */
+    nav {
+        grid-template-columns: 1fr auto;
+        padding: 15px 20px;
+        column-gap: 1rem;
+    }
+
+    .nav-links {
+        display: none;
+        position: absolute;
+        top: 100%;
+        left: 0;
+        width: 100%;
+        flex-direction: column;
+        gap: 25px;
+        padding: 25px;
+        background-color: var(--background);
+    }
+
+    .nav-links.aktiv {
+        display: flex;
+    }
+
+    .burger-knap {
+        display: flex;
+    }
+
+    .nav-ikoner {
+        padding: 0;
+        gap: 1rem;
+    }
+
+    .nav-logo img {
+        width: 75px;
+    }
 }
