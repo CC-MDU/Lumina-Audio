@@ -50,7 +50,7 @@ window.addEventListener('load', function() {
 
 
 
-// Skift mellem højtalerens farver grøn, beige, lyserød og lills. 
+// Skift mellem højtalerens farver grøn, beige, lyserød og lills 
 const produktHoejtaler = document.querySelector('#produkt-hoejtaler');
 const produktFarver = document.querySelectorAll('.produkt-farve');
 

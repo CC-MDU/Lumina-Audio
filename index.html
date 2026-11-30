@@ -1,6 +1,6 @@
-
 <!DOCTYPE html>
 <html lang="da">
+
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -8,9 +8,12 @@
     <link rel="stylesheet" href="css/style.css">
 </head>
 
+
+
+<!-- Body starter her-->
 <body>
 
-<!-- Siden starter her -->
+<!-- Header starter her -->
 <header>
 
     <div class="announcement-bar">
@@ -21,10 +24,12 @@
 
 </header>
 
+
+
 <!-- Navigationsbar -->
 <nav class="navbar">
 
-    <!-- Logo -->
+<!-- Logo -->
     <a href="index.html" class="nav-logo">
         <img src="img/logo.svg" alt="Lumina Audio">
         <span>LUMINA AUDIO</span>
@@ -48,22 +53,22 @@
         placeholder="Søg..."
 >
 
-        <a href="#profil">
-            <img src="img_ikoner/person.svg" alt="Profil">
-        </a>
+    <a href="#profil">
+        <img src="img_ikoner/person.svg" alt="Profil">
+    </a>
 
-        <a href="#favoritter">
-            <img src="img_ikoner/heart.svg" alt="Favoritter">
-        </a>
+     <a href="#favoritter">
+        <img src="img_ikoner/heart.svg" alt="Favoritter">
+    </a>
 
-        <a href="#kurv">
-            <img src="img_ikoner/bag.svg" alt="Indkøbskurv">
-        </a>
+    <a href="#kurv">
+        <img src="img_ikoner/bag.svg" alt="Indkøbskurv">
+     </a>
         
     <button class="burger-knap" id="burger-knap" aria-label="Åbn menu">
-    <span></span>
-    <span></span>
-    <span></span>
+        <span></span>
+        <span></span>
+        <span></span>
     </button>
 
     </div>
@@ -71,454 +76,351 @@
 </nav>
 
 
+
 <!-- Main starter her -->
 <main>
 
-    <!-- Hero sektion -->
-    <div class="hero">
+<!-- Hero sektion -->
+<div class="hero">
 
-        <video id="hero-video" autoplay muted loop playsinline>
-            <source src="img/herovideo.mov" type="video/mp4">
-        </video>
+    <video id="hero-video" autoplay muted loop playsinline>
+        <source src="img/herovideo.mov" type="video/mp4">
+    </video>
 
-        <div class="hero-tekst">
+    <div class="hero-tekst">
 
-            <h1>LUMINA One</h1>
+        <h1>LUMINA One</h1>
 
-            <p>En lille højtaler. Store øjeblikke</p>
+         <p>En lille højtaler. Store øjeblikke</p>
 
-            <div class="hero-knapper">
+    <div class="hero-knapper">
 
-                <button type="button" class="knap">
-                    <img src="img_ikoner/bag_light.svg"
-                         alt="" class="ikon-lys">
+    <button type="button" class="knap">
+         <img src="img_ikoner/bag_light.svg" alt="Bag Ikon" class="ikon-lys">
+         <img src="img_ikoner/bag_dark.svg" alt="Bag Ikon" class="ikon-moerk">
+        Køb nu
+    </button>
 
-                    <img src="img_ikoner/bag_dark.svg"
-                         alt="" class="ikon-moerk">
+    <a href="#laes-mere" class="knap">
+        <img src="img_ikoner/play_light.svg" alt="Play Ikon" class="ikon-lys">
+        <img src="img_ikoner/play_dark.svg" alt="Play Ikon" class="ikon-moerk">
+        Læs mere
+    </a>
+    </div>
+    </div>
+</div>
 
-                    Køb nu
-                </button>
 
-                <a href="#laes-mere" class="knap">
+<!-- Lumina One våd og tør sektion -->
+<section class="vaad-toer-sektion">
 
-                    <img src="img_ikoner/play_light.svg"
-                         alt="" class="ikon-lys">
+     <!-- TØR VERSION -->
+     <div class="toer-sektion aktiv">
 
-                    <img src="img_ikoner/play_dark.svg"
-                         alt="" class="ikon-moerk">
+    <div class="kort-indhold">
 
-                    Læs mere
+    <!-- Billede -->
+    <div class="toer-billede">
+        <img src="img/speakerdry.svg" alt="LUMINA One højtaler">
+    </div>
 
-                </a>
+    <!-- Produktinformation -->
+    <div class="produkt-info">
+        <h2>LUMINA One</h2>
+        <p> Kraftfuld lyd, stemningsfuldt lys og et tidsløst design, der kan følge dig overalt. </p>
 
-            </div>
+    <!-- Egenskaber -->
+    <div class="egenskaber">
+
+    <div class="egenskab">
+        <img src="img_ikoner/battery.svg" alt="Batteri ikon">
+        <span>18 timer</span>
+    </div>
+
+    <div class="egenskab">
+        <img src="img_ikoner/soundwave.svg" alt="Lydstyrke ikon">
+        <span>100 dB</span>
+    </div>
+
+    <div class="egenskab">
+        <img src="img_ikoner/fjer.svg" alt="Vægt ikon">
+        <span>1,5 kg</span>
+    </div>
+
+    </div>
+
+<!-- Produktknapper -->
+    <div class="produkt-knapper">
+
+    <button type="button" class="knap">
+
+        <img src="img_ikoner/bag_light.svg" alt="Bag Ikon" class="ikon-lys">
+        <img src="img_ikoner/bag_dark.svg" alt="Bag Ikon" class="ikon-moerk">
+        Køb nu
+    </button>
+
+        <a href="#laes-mere" class="knap">
+
+        <img src="img_ikoner/play_light.svg" alt="Play ikon" class="ikon-lys">
+        <img src="img_ikoner/play_dark.svg" alt="Play Ikon" class="ikon-moerk">
+        Læs mere
+        </a>
 
         </div>
+
+    <!-- Skift til våd version -->
+    <button class="skift-vaad" type="button" onclick="skiftvaad()">
+        Oplev LUMINA One uden begrænsninger →
+    </button>
+
+    </div>
+
+    </div>
+
+    </div>
+
+    <!-- VÅD VERSION -->
+    <div class="vaad-sektion">
+
+    <div class="kort-indhold">
+
+    <!-- Billede -->
+    <div class="vaad-billede">
+        <img src="img/speakerwet.svg" alt="Våd LUMINA One højtaler">
+    </div>
+
+    <!-- Produktinformation -->
+    <div class="produkt-info">
+        <h2>Musik uden begrænsninger</h2>
+        <p>
+        Tag LUMINA One med dig til poolen,
+        stranden og slip bekymringerne for
+        våde fingre eller regn.
+        </p>
+
+
+    <!-- Egenskaber -->
+    <div class="egenskaber">
+
+    <div class="egenskab">
+        <img src="img_ikoner/drop.svg" alt="Vanddråbe ikon">
+        <span>IPX7</span>
+    </div>
 
     </div>
 
 
-    <!-- Lumina One våd og tør sektion -->
-    <section class="vaad-toer-sektion">
+    <!-- Produktknapper -->
+    <div class="produkt-knapper">
 
-        <!-- TØR VERSION -->
-        <div class="toer-sektion aktiv">
+    <button type="button" class="knap">
 
-            <div class="kort-indhold">
+        <img src="img_ikoner/bag_light.svg" alt="Bag Ikon" class="ikon-lys">
+        <img src="img_ikoner/bag_dark.svg" alt="Bag Ikon" class="ikon-moerk">
+        Køb nu
+    </button>
 
-                <!-- Billede -->
-                <div class="toer-billede">
-                    <img src="img/speakerdry.svg"
-                         alt="LUMINA One højtaler">
-                </div>
+    <a href="#laes-mere" class="knap">
+        <img src="img_ikoner/play_light.svg" alt="Play Ikon" class="ikon-lys">
+        <img src="img_ikoner/play_dark.svg" alt="Play Ikon" class="ikon-moerk">
+        Læs mere
+    </a>
 
+    </div>
 
-                <!-- Produktinformation -->
-                <div class="produkt-info">
+    <!-- Skift til tør version -->
+    <button class="skift-toer" type="button" onclick="skifttoer()">
+        Se LUMINA One →
+    </button>
 
-                    <h2>LUMINA One</h2>
+    </div>
 
-                    <p>
-                        Kraftfuld lyd, stemningsfuldt lys og et
-                        tidsløst design, der kan følge dig overalt.
-                    </p>
+    </div>
 
+     </div>
 
-                    <!-- Egenskaber -->
-                    <div class="egenskaber">
-
-                        <div class="egenskab">
-                            <img src="img_ikoner/battery.svg"
-                                 alt="Batteri ikon">
-                            <span>18 timer</span>
-                        </div>
-
-                        <div class="egenskab">
-                            <img src="img_ikoner/soundwave.svg"
-                                 alt="Lydstyrke ikon">
-                            <span>100 dB</span>
-                        </div>
-
-                        <div class="egenskab">
-                            <img src="img_ikoner/fjer.svg"
-                                 alt="Vægt ikon">
-                            <span>1,5 kg</span>
-                        </div>
-
-                    </div>
-
-
-                    <!-- Produktknapper -->
-                    <div class="produkt-knapper">
-
-                        <button type="button" class="knap">
-
-                            <img src="img_ikoner/bag_light.svg"
-                                 alt="" class="ikon-lys">
-
-                            <img src="img_ikoner/bag_dark.svg"
-                                 alt="" class="ikon-moerk">
-
-                            Køb nu
-
-                        </button>
-
-                        <a href="#laes-mere" class="knap">
-
-                            <img src="img_ikoner/play_light.svg"
-                                 alt="" class="ikon-lys">
-
-                            <img src="img_ikoner/play_dark.svg"
-                                 alt="" class="ikon-moerk">
-
-                            Læs mere
-
-                        </a>
-
-                    </div>
-
-
-                    <!-- Skift til våd version -->
-                    <button class="skift-vaad"
-                            type="button"
-                            onclick="skiftvaad()">
-
-                        Oplev LUMINA One uden begrænsninger →
-
-                    </button>
-
-                </div>
-
-            </div>
-
-        </div>
-
-
-        <!-- VÅD VERSION -->
-        <div class="vaad-sektion">
-
-            <div class="kort-indhold">
-
-                <!-- Billede -->
-                <div class="vaad-billede">
-                    <img src="img/speakerwet.svg"
-                         alt="Våd LUMINA One højtaler">
-                </div>
-
-
-                <!-- Produktinformation -->
-                <div class="produkt-info">
-
-                    <h2>Musik uden begrænsninger</h2>
-
-                    <p>
-                        Tag LUMINA One med dig til poolen,
-                        stranden og slip bekymringerne for
-                        våde fingre eller regn.
-                    </p>
-
-
-                    <!-- Egenskaber -->
-                    <div class="egenskaber">
-
-                        <div class="egenskab">
-                            <img src="img_ikoner/drop.svg"
-                                 alt="Vanddråbe ikon">
-                            <span>IPX7</span>
-                        </div>
-
-                    </div>
-
-
-                    <!-- Produktknapper -->
-                    <div class="produkt-knapper">
-
-                        <button type="button" class="knap">
-
-                            <img src="img_ikoner/bag_light.svg"
-                                 alt="" class="ikon-lys">
-
-                            <img src="img_ikoner/bag_dark.svg"
-                                 alt="" class="ikon-moerk">
-
-                            Køb nu
-
-                        </button>
-
-                        <a href="#laes-mere" class="knap">
-
-                            <img src="img_ikoner/play_light.svg"
-                                 alt="" class="ikon-lys">
-
-                            <img src="img_ikoner/play_dark.svg"
-                                 alt="" class="ikon-moerk">
-
-                            Læs mere
-
-                        </a>
-
-                    </div>
-
-
-                    <!-- Skift til tør version -->
-                    <button class="skift-toer"
-                            type="button"
-                            onclick="skifttoer()">
-
-                        Se LUMINA One →
-
-                    </button>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
+</section>
 
 
 <section class="lys-farver-sektion">
 
     <div class="lys-farver-indhold">
 
-        <!-- Venstre side: Højtaler og farvevælger -->
-        <div class="lys-produkt">
+    <!-- Venstre side: Højtaler og farvevælger -->
+    <div class="lys-produkt">
 
-            <div class="hoejtaler">
-                <img id="lys-hoejtaler" src="img/beigespeaker.svg" 
-                alt="Beige LUMINA One højtaler">
-            </div>
+    <div class="hoejtaler">
+        <img id="lys-hoejtaler" src="img/beigespeaker.svg" alt="Beige LUMINA One højtaler">
+    </div>
 
-            <div class="farve-vaelger">
-                <button type="button" class="farve-valg" data-billede="img/yellowspeaker.svg">
-                <img src="img/yellow.svg" alt="Gul farve">
-                </button>
+    <div class="farve-vaelger">
+    <button type="button" class="farve-valg" data-billede="img/yellowspeaker.svg">
+        <img src="img/yellow.svg" alt="Gul farve">
+    </button>
                 
-                <button type="button" class="farve-valg" data-billede="img/orangespeaker.svg">
-                <img src="img/orange.svg" alt="Orange farve">
-                </button>
+    <button type="button" class="farve-valg" data-billede="img/orangespeaker.svg">
+        <img src="img/orange.svg" alt="Orange farve">
+    </button>
 
-                <button type="button" class="farve-valg" data-billede="img/greenspeaker.svg">
-                <img src="img/green.svg" alt="Grøn farve">
-                </button>
-            </div>
+    <button type="button" class="farve-valg" data-billede="img/greenspeaker.svg">
+        <img src="img/green.svg" alt="Grøn farve">
+    </button>
 
-        </div>
+    </div>
 
-        <!-- Højre side: Produktinformation -->
-        <div class="produkt-info">
+    </div>
 
-            <h2>Lyd, der lyser op</h2>
+    <!-- Højre side: Produktinformation -->
+    <div class="produkt-info">
 
-            <p>
-                LUMINA One kombinerer kraftfuld lyd med
-                indbygget stemningslys.
-                Vælg mellem 3 forskellige vibes med
-                inspiration fra solen.
-                Eller lav din egen stemning i den
-                medhørende app.
-            </p>
+        <h2>Lyd, der lyser op</h2>
 
-            <div class="produkt-knapper">
+        <p>
+         LUMINA One kombinerer kraftfuld lyd med
+        indbygget stemningslys.
+        Vælg mellem 3 forskellige vibes med
+        inspiration fra solen.
+        Eller lav din egen stemning i den
+        medhørende app.
+        </p>
 
-                <button type="button" class="knap">
-                    <img src="img_ikoner/bag_light.svg"
-                         alt="" class="ikon-lys">
-                    <img src="img_ikoner/bag_dark.svg"
-                         alt="" class="ikon-moerk">
-                    Køb nu
-                </button>
+    <div class="produkt-knapper">
 
-                <a href="#laes-mere" class="knap">
-                    <img src="img_ikoner/play_light.svg"
-                         alt="" class="ikon-lys">
-                    <img src="img_ikoner/play_dark.svg"
-                         alt="" class="ikon-moerk">
-                    Læs mere
-                </a>
+    <button type="button" class="knap">
+        <img src="img_ikoner/bag_light.svg" alt="Bag Ikon" class="ikon-lys">
+        <img src="img_ikoner/bag_dark.svg" alt="Bag Ikon" class="ikon-moerk">
+        Køb nu
+    </button>
 
-            </div>
+    <a href="#laes-mere" class="knap">
+        <img src="img_ikoner/play_light.svg" alt="Bag Ikon" class="ikon-lys">
+        <img src="img_ikoner/play_dark.svg" alt="Bag Ikon" class="ikon-moerk">
+        Læs mere
+    </a>
 
-        </div>
+    </div>
+
+    </div>
 
     </div>
 
 </section>
 
 <!--Sektion med appens funktioner -->
-
 <section class= "app-sektion">
 
-<article class="app-kort-indhold">
-
+    <article class="app-kort-indhold">
 
     <div class="app-billede">
         <img src="img/shareapp.svg" alt="app billede share">
     </div>
 
-    
     <div class="produkt-info">
-
         <h2>Social connect</h2>
-
         <p>
         Med shareconnect kan I blande jeres playlister, samt styre højtaleren fra flere enheder. 
         Lad alle være med til at skabe stemningen. 
         </p>
 
-
     <div class="produkt-knapper">
 
-        <button type="button" class="knap">
+    <button type="button" class="knap">
+        <img src="img_ikoner/bag_light.svg" alt="Bag Ikon" class="ikon-lys">
+        <img src="img_ikoner/bag_dark.svg" alt="Bag Ikon" class="ikon-moerk">
+         Køb nu 
+    </button>
 
-        <img src="img_ikoner/bag_light.svg" alt="" class="ikon-lys">
-
-        <img src="img_ikoner/bag_dark.svg" alt="" class="ikon-moerk">
-
-        Køb nu 
-        </button>
-
-        <a href="#laes-mere" class="knap">
-
-        <img src="img_ikoner/play_light.svg" alt="" class="ikon-lys">
-
-        <img src="img_ikoner/play_dark.svg" alt="" class="ikon-moerk">
-
+    <a href="#laes-mere" class="knap">
+        <img src="img_ikoner/play_light.svg" alt="Play Ikon" class="ikon-lys">
+        <img src="img_ikoner/play_dark.svg" alt="Play Ikon" class="ikon-moerk">
         Læs mere
-
-        </a>
-
-    </div>
+    </a>
 
     </div>
 
-</article>
+    </div>
+
+    </article>
 
 
- <article class="app-kort-indhold" id="kort-to">
-
+    <article class="app-kort-indhold" id="kort-to">
 
     <div class="app-billede">
         <img src="img/connectapp.svg" alt="app billede connect">
     </div>
 
-    
     <div class="produkt-info">
-
         <h2>Flere højtalere, fælles oplevelse</h2>
-
         <p>
         Med appen kan du nemt forbinde op til tre LUMINA One enheder. 
         Skab en endnu mere fyldig lydoplevelse og lad musikken sprede sig i hele rummet 
         – uanset hvor du er og hvem du er sammen med. 
         </p>
 
-
     <div class="produkt-knapper">
 
-        <button type="button" class="knap">
-
-        <img src="img_ikoner/bag_light.svg" alt="" class="ikon-lys">
-
-        <img src="img_ikoner/bag_dark.svg" alt="" class="ikon-moerk">
-
+    <button type="button" class="knap">
+        <img src="img_ikoner/bag_light.svg" alt="Bag Ikon" class="ikon-lys">
+        <img src="img_ikoner/bag_dark.svg" alt="Bag Ikon" class="ikon-moerk">
         Køb nu 
-        </button>
+    </button>
 
-        <a href="#laes-mere" class="knap">
-
-        <img src="img_ikoner/play_light.svg" alt="" class="ikon-lys">
-
-        <img src="img_ikoner/play_dark.svg" alt="" class="ikon-moerk">
-
+    <a href="#laes-mere" class="knap">
+        <img src="img_ikoner/play_light.svg" alt="Play Ikon" class="ikon-lys">
+        <img src="img_ikoner/play_dark.svg" alt="Play Ikon" class="ikon-moerk">
         Læs mere
-
-        </a>
+    </a>
 
     </div>
+
     <div class="egenskaber">
 
      <div class="egenskab">
-        <img src="img_ikoner/scrollpil.svg"
-        alt="Scroll ikon">
+        <img src="img_ikoner/scrollpil.svg"  alt="Scroll ikon">
         <span>Swipe for at udforske appen</span>
     </div>
 
      </div>
 
-
-
     </div>
 
-</article>
+    </article>
 
-<article class="app-kort-indhold">
+    <article class="app-kort-indhold">
 
 
     <div class="app-billede">
         <img src="img/colorapp.svg" alt="app billede color">
     </div>
-
     
     <div class="produkt-info">
-
         <h2>Lys til din lyd</h2>
-
         <p>
         I appen kan du vælge lige den farve der passer til din stemning. 
         Vælg de forudindstillede lys eller lav din helt egen. 
         Skab den stemning du vil. 
         </p>
 
-
     <div class="produkt-knapper">
 
-        <button type="button" class="knap">
-
-        <img src="img_ikoner/bag_light.svg" alt="" class="ikon-lys">
-
-        <img src="img_ikoner/bag_dark.svg" alt="" class="ikon-moerk">
-
+    <button type="button" class="knap">
+        <img src="img_ikoner/bag_light.svg" alt="Bag Ikon" class="ikon-lys">
+        <img src="img_ikoner/bag_dark.svg" alt="Bag Ikon" class="ikon-moerk">
         Køb nu 
-        </button>
+    </button>
 
-        <a href="#laes-mere" class="knap">
-
-        <img src="img_ikoner/play_light.svg" alt="" class="ikon-lys">
-
-        <img src="img_ikoner/play_dark.svg" alt="" class="ikon-moerk">
-
+    <a href="#laes-mere" class="knap">
+        <img src="img_ikoner/play_light.svg" alt="Play Ikon" class="ikon-lys">
+        <img src="img_ikoner/play_dark.svg" alt="Play Ikon" class="ikon-moerk">
         Læs mere
-
-        </a>
-
-    </div>
+    </a>
 
     </div>
 
-</article>
+    </div>
+
+    </article>
+    
 </section>
 
 <!-- Vælg farve sektion -->
@@ -534,56 +436,49 @@
 
     <div class="produkt-farver">
 
-        <button class="produkt-farve"
-            data-billede="img/swatchpurple.svg"
-            data-alt="Lumina One i Lavender">
-            <span class="farve-lavender"></span>
-            <span>Lavender Mist</span>
-        </button>
+    <button class="produkt-farve"
+        data-billede="img/swatchpurple.svg"
+        data-alt="Lumina One i Lavender">
+        <span class="farve-lavender"></span>
+        <span>Lavender Mist</span>
+    </button>
 
-        <button class="produkt-farve valgt"
-            data-billede="img/swatchbeige.svg"
-            data-alt="Lumina One i Warm Cream">
-            <span class="farve-cream"></span>
-            <span>Moonlight White</span>
-        </button>
+    <button class="produkt-farve valgt"
+        data-billede="img/swatchbeige.svg"
+        data-alt="Lumina One i Warm Cream">
+        <span class="farve-cream"></span>
+        <span>Moonlight White</span>
+    </button>
 
-        <button class="produkt-farve"
-            data-billede="img/swatchgreen.svg"
-            data-alt="Lumina One i Sage Green">
-            <span class="farve-sage"></span>
-            <span>Sage Green</span>
-        </button>
+    <button class="produkt-farve"
+        data-billede="img/swatchgreen.svg"
+        data-alt="Lumina One i Sage Green">
+        <span class="farve-sage"></span>
+        <span>Sage Green</span>
+    </button>
 
-        <button class="produkt-farve"
-            data-billede="img/swatchpink.svg"
-            data-alt="Lumina One i Dusty Pink">
-            <span class="farve-pink"></span>
-            <span>Dusty Rose</span>
-        </button>
+    <button class="produkt-farve"
+        data-billede="img/swatchpink.svg"
+        data-alt="Lumina One i Dusty Pink">
+        <span class="farve-pink"></span>
+        <span>Dusty Rose</span>
+    </button>
 
     </div>
 
     <div class="produkt-knapper">
 
-        <button type="button" class="knap">
-
-        <img src="img_ikoner/bag_light.svg" alt="" class="ikon-lys">
-
-        <img src="img_ikoner/bag_dark.svg" alt="" class="ikon-moerk">
-
+    <button type="button" class="knap">
+        <img src="img_ikoner/bag_light.svg" alt="Bag Ikon" class="ikon-lys">
+        <img src="img_ikoner/bag_dark.svg" alt="Bag Ikon" class="ikon-moerk">
         Køb nu 
-        </button>
+    </button>
 
-        <a href="#laes-mere" class="knap">
-
-        <img src="img_ikoner/play_light.svg" alt="" class="ikon-lys">
-
-        <img src="img_ikoner/play_dark.svg" alt="" class="ikon-moerk">
-
+    <a href="#laes-mere" class="knap">
+        <img src="img_ikoner/play_light.svg" alt="Play Ikon" class="ikon-lys">
+        <img src="img_ikoner/play_dark.svg" alt="Play Ikon" class="ikon-moerk">
         Læs mere
-
-        </a>
+    </a>
 
     </div>
 
@@ -614,6 +509,7 @@
 
 <!-- Her starter footer -->
 <footer class="footer-sektion">
+
     <section class="footer-brand">
         <img src="img/logo.svg" alt="LUMINA Audio Logo">
         <h2>LUMINA AUDIO</h2>
@@ -640,7 +536,8 @@
     </section>
 
     <nav class="footer-links" aria-label="Links">
-    <h2>Nyttige links</h2>
+
+        <h2>Nyttige links</h2>
     <ul>
         <li>Kundeservice og support</li> 
         <li>FAQ</li>
@@ -654,40 +551,40 @@
         <li>Fragt og levering</li>
         <li>Persondatapolitik</li>
     </ul>
+
     </nav>
 
-<section class="footer-some">
-    <h2>SoMe</h2>
+    <section class="footer-some">
+        <h2>SoMe</h2>
 
     <div class="some-ikoner">
 
-        <div>
+    <div>
         <img src="img_ikoner/insta.svg" alt="Instagram">
         <img src="img_ikoner/instac.svg" alt="Instagram">
-        </div>
+    </div>
 
-        <div>
+    <div>
         <img src="img_ikoner/fb.svg" alt="Facebook">
         <img src="img_ikoner/fbc.svg" alt="Facebook">
-        </div>
+    </div>
 
-        <div>
+    <div>
         <img src="img_ikoner/tt.svg" alt="TikTok">
         <img src="img_ikoner/ttc.svg" alt="Tiktok">
-        </div>
+    </div>
 
-        <div>
+    <div>
         <img src="img_ikoner/pin.svg" alt="Pinterest">
         <img src="img_ikoner/pinc.svg" alt="Pinterest">
-        </div>
+    </div>
 
     </div>
-</section>
+    </section>
 
 </footer>
 
-
-  
  <script src="js/script.js"></script>
+ 
 </body>
 </html>

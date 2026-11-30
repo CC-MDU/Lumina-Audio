@@ -1,15 +1,6 @@
 *{box-sizing: border-box;}
 
-/*Får siden til at scrolle smooth ned ved tryk af link*/
-html{
-scroll-behavior: smooth;
-}
-
-@media (max-width: 768px){
-
-}
-
-/*farvepalette*/
+/* Farvepalette */
 :root{
     --background:#f6f1e7;
     --border-color:#e7dbc7;
@@ -18,6 +9,10 @@ scroll-behavior: smooth;
     --outline:#B7AB96;
 
 }
+
+
+
+/* FONTE TIL LANDINGPAGE */
 
 @font-face{
     font-family: 'dm-sans';
@@ -33,12 +28,14 @@ scroll-behavior: smooth;
     font-style: normal;
 }
 
+
+
 body{
 background-color: var(--background);
 margin:0;
 }
 
-/*Er vores sektion med 15% studierabat+tilfredshedsgaranti*/
+/* Er vores sektion med 15% studierabat+tilfredshedsgaranti */
 .announcement-bar{
     background-color:var(--contrast);
     text-align: center;
@@ -56,7 +53,7 @@ margin:0;
     
 }
 
-/*styling af logo*/
+/* Styling af logo i nav */
 
 .nav-logo img{
     width: 100px;
@@ -67,7 +64,8 @@ margin:0;
     align-items:center;
     text-decoration:none;
 }
-/*vores navigationsbar*/
+
+/* Vores navigationsbar */
 nav{
     position:sticky;
     top: 0;
@@ -84,7 +82,7 @@ backdrop-filter: blur(10px);
 -webkit-backdrop-filter: blur(10px);
 }
 
-/*Styling af links inde i vores navigationsbar*/
+/* Styling af links inde i vores navigationsbar */
 nav a{
     color: var(--contrast);
     text-decoration: none;
@@ -94,7 +92,7 @@ nav a{
     
 }
 
-/*de ikoner vi har i vores nav*/
+/* De ikoner vi har i vores nav */
 .nav-ikoner{
     /*margin-left:auto;*/
     display: flex;
@@ -129,7 +127,7 @@ nav a{
     content: url("../img_ikoner/bagfill.svg");
 }
 
-/*række af vores tekst links*/
+/* Række af vores tekst links */
 .nav-links{
     display: flex;
     gap:3rem;
@@ -166,7 +164,7 @@ a {
     display: block;
 }
 
-/*vores hero sektion*/
+/* Vores hero sektion */
 .hero{
     position: relative;
     width: 100%;
@@ -175,7 +173,7 @@ a {
 
 }
 
-/*vores video*/
+/* Vores video */
 #hero-video{
     width: 100%;
     height: 100%;
@@ -183,7 +181,7 @@ a {
     display:block;
 }
 
-/*Det her gør at der er blur rundt om videoen så den blender mere end i siden*/
+/* Det her gør at der er blur rundt om videoen så den blender mere end i siden */
 /* Blød overgang forneden */
 .hero::after{
     content: "";
@@ -278,15 +276,15 @@ a {
 }
 
 
-/* Våd og tør sektion */
 
+/* STYLING AF VÅD OG TØR SEKTION, HVOR KNAPPER DER BRUGES IGENNEM HELE SIDEN OGSÅ INDEGÅR */
+
+/* Våd og tør sektion */
 .vaad-toer-sektion {
     display: flex;
     justify-content: center;
     padding: 80px 20px;
 }
-
-
 
 .toer-sektion,
 .vaad-sektion {
@@ -307,7 +305,6 @@ a {
 }
 
 /* Billede og tekst ved siden af hinanden */
-
 .kort-indhold {
     display: grid;
     grid-template-columns: 1fr 1fr;
@@ -317,7 +314,6 @@ a {
 }
 
 /* Produktbilleder */
-
 .toer-billede,
 .vaad-billede {
     grid-area: billede;
@@ -331,7 +327,6 @@ a {
 }
 
 /* Produktinformation */
-
 .produkt-info {
     grid-area: tekst;
     text-align: center;
@@ -352,7 +347,6 @@ a {
 }
 
 /* Egenskaber */
-
 .egenskaber {
     display: flex;
     justify-content: center;
@@ -376,7 +370,6 @@ a {
 }
 
 /* Produktknapper */
-
 .produkt-knapper {
     display: flex;
     justify-content: center;
@@ -384,7 +377,6 @@ a {
 }
 
 /* Skift mellem våd og tør */
-
 .skift-vaad,
 .skift-toer {
     display: block;
@@ -398,6 +390,9 @@ a {
     cursor: pointer;
 }
 
+
+
+/* STYLING AF FARVET LYS SEKTION */
 
 /* Styling af farvet lys sektion */
 .lys-farver-sektion {
@@ -431,6 +426,7 @@ a {
     width: 100%;
 }
 
+/* Placering af højtaler class, hvor billede af højtaler er i */
 .hoejtaler {
     display: flex;
     justify-content: center;
@@ -438,13 +434,14 @@ a {
     width: 100%;
 }
 
+/* Størrelse på billede af højtaler i sektionen */
 .hoejtaler img {
     width: 100%;
     height: 450px;
     object-fit: contain;
 }
 
-/* Styling af farvevælger */
+/* Styling af farvevælger med placering og mellemrum */
 .farve-vaelger {
     display: flex;
     justify-content: center;
@@ -453,6 +450,7 @@ a {
     width: 100%;
 }
 
+/* Styling af "knap" som vi har lavet de 3 billeder til */
 .farve-valg {
     flex: 1;
     min-width: 0;
@@ -462,6 +460,7 @@ a {
     cursor: pointer;
 }
 
+/* Størrelse på billeder i "knap" */
 .farve-valg img {
     width: 100%;
     height: 100%;
@@ -483,6 +482,9 @@ Hvordan står tingene i forhold til hinanden. */
 }
 
 
+
+/* APP SEKTION STYLING */
+
 /* App sektion med vandret scrolling */
 .app-sektion {
     display: flex;
@@ -493,6 +495,7 @@ Hvordan står tingene i forhold til hinanden. */
     margin-bottom:128px;
 }
 
+/* Størrelse og placering af indhold i app kortet */
 .app-kort-indhold {
     flex: 0 0 80vw;
     scroll-snap-align: center;
@@ -502,6 +505,7 @@ Hvordan står tingene i forhold til hinanden. */
     text-align: center;
 }
 
+/* Størrelse på billede til app */
 .app-billede img {
     height: 550px;
     width: auto;
@@ -509,11 +513,16 @@ Hvordan står tingene i forhold til hinanden. */
     margin: 0 auto;
 }
 
+/* Størrelse bredde, skriftstørrelse og bredde på p */
 .app-kort-indhold .produkt-info p {
     max-width: 600px;
     width: 100%;
     margin: 16px;
 }
+
+
+
+/* STYLING AF VÆLG FARVE SEKTIONEN */
 
 /* Styling af vælg-farve sektion */
 .farve-sektion {
@@ -590,12 +599,16 @@ Hvordan står tingene i forhold til hinanden. */
     margin-bottom: 32px;
 }
 
-
 /* Skygge på farverne */
 .produkt-farve.valgt span:first-child {
     box-shadow: inset 0 0 12px rgba(0, 0, 0, 0.35);
 }
 
+
+
+/* STYLING AF UNIVERS SEKTION */
+
+/* Syling af billeder i denne sektion */
 .univers-billeder {
 display: flex;
 gap: 32px;
@@ -604,6 +617,7 @@ flex-shrink: 0;
 padding: 32px 16px;
 }
 
+/* Styling af h2 i denne sektion */
 .univers-sektion .univers-overskrift h2{
     text-align: center;
     font-family: 'outfit', sans-serif; 
@@ -611,9 +625,14 @@ padding: 32px 16px;
     font-size: 48px;
 }
 
+/* Margin i bunden, som sørger for afstand til næste sektion */
 .univers-sektion {
     margin-bottom: 128px;
 }
+
+
+
+/* STYLING AF FOOTER */
 
 /* Styling af footersektion, som deles op i kolonner */
 .footer-sektion {
@@ -765,15 +784,18 @@ og bestemer marginer og padding for hele listen */
     display: block;
 }
 
+/* Overskrift i footer ved SoMe */
 .footer-some h2 {
 font-family: 'outfit', sans-serif;
 font-weight: 400;
 font-size: 24px;
 }
 
+
+
 /* ALT STYLING TIL RESPONSIVT DESIGN */
 
-/* Burger menu */
+/* Stylingn af burger menu i nav*/
 .burger-knap {
     display: none;
     flex-direction: column;
@@ -784,6 +806,7 @@ font-size: 24px;
     padding: 5px;
 }
 
+/* Størrelse og farve */
 .burger-knap span {
     width: 25px;
     height: 2px;
@@ -796,108 +819,216 @@ font-size: 24px;
 /* Responsivt design ved mobil */
 @media (max-width: 768px) {
 
-    .vaad-toer-sektion {
-        
-    }
-
-    .hero-tekst {
-        width:100%;
-        text-align: center;
-        padding: 20px;
-        margin 0 auto;
-    }
-
-    .hero-tekst h1 {
-        font-size: 32px;
-        text-shadow: 0 4px 10px rgb(255, 255, 255);
-    }
-
-    .hero-tekst p {
-        font-size: 16px;
-        text-shadow: 0 4px 10px rgb(255, 255, 255);
-    }
-
-    .hero-tekst {
-        text-align: center;
-
-    }
-
-/* Responsiv nav */
-    nav {
-        grid-template-columns: 1fr auto;
-        padding: 15px 20px;
-        column-gap: 1rem;
-    }
-
-    .nav-links {
-        display: none;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-        flex-direction: column;
-        gap: 25px;
-        padding: 25px;
-        background-color: var(--background);
-    }
-
-    .nav-links.aktiv {
-        display: flex;
-    }
-
-    .burger-knap {
-        display: flex;
-    }
-
-    .nav-ikoner {
-        padding: 0;
-        gap: 1rem;
-    }
-
-    .nav-logo img {
-        width: 75px;
-    }
+/* Forskelligt responsivt design indtil det så godt ud i dette format */  
+.vaad-toer-sektion {
+display: flex;
+flex-wrap: wrap;
+gap: 20px;
 }
+
+.app-kort-indhold {
+flex: 0 0 80vw;
+scroll-snap-align: center;
+display: flex;
+flex-direction: column;
+align-items: center;
+text-align: center;
+}
+
+.app-billede img {
+height: 400px;
+width: auto;
+display: block;
+margin: 0 auto;
+}
+
+.produkt-info h2 {
+font-size: 32px;
+}
+
+.lys-farver-sektion {
+display: flex;
+flex-wrap: wrap;
+gap: 20px;
+}
+
+.produkt-farve span:first-child {
+width: 50px;
+height: 50px;
+border-radius: 50%;
+}
+
+.univers-billeder img {
+width: 120px;
+height: auto;
+}
+
+.univers-overskrift h2{
+font-size: 16px;   
+}
+
+.hero-tekst {
+width:100%;
+text-align: center;
+padding: 20px;
+margin: 0 auto;
+}
+
+.hero-tekst h1 {
+font-size: 32px;
+text-shadow: 0 4px 10px rgb(255, 255, 255);
+}
+
+.hero-tekst p {
+font-size: 16px;
+text-shadow: 0 4px 10px rgb(255, 255, 255);
+}
+
+.hero-tekst {
+text-align: center;
+}
+
+
+
+/* Responsiv nav - Burger knap vises og links pakkes væk. Logo gøres mindre. Ikoners mellemrum ændres.*/
+nav {
+grid-template-columns: 1fr auto;
+padding: 15px 20px;
+column-gap: 1rem;
+}
+
+.nav-links {
+display: none;
+position: absolute;
+top: 100%;
+left: 0;
+width: 100%;
+flex-direction: column;
+gap: 25px;
+padding: 25px;
+background-color: var(--background);
+}
+
+.nav-links.aktiv {
+display: flex;
+}
+
+.burger-knap {
+display: flex;
+}
+
+.nav-ikoner {
+padding: 0;
+gap: 1rem;
+}
+
+.nav-logo img {
+width: 75px;
+}
+
+
+
+/* Footer-sektion - Billedstørellse gøres mindre. Laves til én kolonne med nye afstande og padding. Skrift størrelse ændres. 
+Alt står ovenpå hinanden nu*/
+
+.footer-sektion {
+grid-template-columns: 1fr;
+ gap: 35px;
+padding: 40px 24px;
+}
+
+.footer-brand,
+.footer-nyhedsbrev,
+.footer-links,
+.footer-some {
+grid-column: 1;
+width: 100%;
+}
+
+.footer-brand img {
+ width: 120px;
+}
+
+.footer-brand p {
+font-size: 14px;
+max-width: 100%;
+}
+
+.footer-brand h2,
+.footer-nyhedsbrev h2,
+.footer-links h2,
+.footer-some h2 {
+font-size: 21px;
+}
+
+.footer-nyhedsbrev h2 {
+margin-bottom: 20px;
+}
+
+.nyhedsbrev-form input,
+.nyhedsbrev-form .knap {
+max-width: 100%;
+}
+
+.footer-links {
+align-items: flex-start;
+}
+
+.footer-links li {
+font-size: 14px;
+margin-bottom: 12px;
+}
+
+.some-ikoner {
+flex-direction: row;
+gap: 20px;
+}
+
+.some-ikoner div {
+width: 25px;
+height: 25px;
+}
+}
+
 
 
 /* Responsivt design ved tablet */
 @media (max-width: 1100px) {
 
-    
+/* Responsiv nav - Burger knap vises og links pakkes væk. Logo gøres mindre. Ikoners mellemrum ændres.*/
+nav {
+grid-template-columns: 1fr auto;
+padding: 15px 20px;
+column-gap: 1rem;
+}
 
-/* Responsiv nav */
-    nav {
-        grid-template-columns: 1fr auto;
-        padding: 15px 20px;
-        column-gap: 1rem;
-    }
+/*Links vises ikke længere */
+.nav-links {
+display: none;
+position: absolute;
+top: 100%;
+left: 0;
+width: 100%;
+flex-direction: column;
+gap: 25px;
+padding: 25px;
+background-color: var(--background);
+}
 
-    .nav-links {
-        display: none;
-        position: absolute;
-        top: 100%;
-        left: 0;
-        width: 100%;
-        flex-direction: column;
-        gap: 25px;
-        padding: 25px;
-        background-color: var(--background);
-    }
+.nav-links.aktiv {
+display: flex;
+}
 
-    .nav-links.aktiv {
-        display: flex;
-    }
+.burger-knap {
+display: flex;
+}
 
-    .burger-knap {
-        display: flex;
-    }
+.nav-ikoner {
+padding: 0;
+gap: 1rem;
+}
 
-    .nav-ikoner {
-        padding: 0;
-        gap: 1rem;
-    }
-
-    .nav-logo img {
-        width: 75px;
-    }
+.nav-logo img {
+width: 75px;
+}
 }
