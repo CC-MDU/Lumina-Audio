@@ -111,19 +111,22 @@ nav a{
 }
 
 /* Hover på søgeikon */
-.nav-ikoner a:nth-child(1):hover img {
+.nav-ikoner .soege-knap:hover img {
     content: url("../img_ikoner/searchbold.svg");
 }
 
-.nav-ikoner a:nth-child(2):hover img {
+/* Hover på profil */
+.nav-ikoner a[href="#profil"]:hover img {
     content: url("../img_ikoner/personfill.svg");
 }
 
-.nav-ikoner a:nth-child(3):hover img {
+/* Hover på favoritter */
+.nav-ikoner a[href="#favoritter"]:hover img {
     content: url("../img_ikoner/heartfill.svg");
 }
 
-.nav-ikoner a:nth-child(4):hover img {
+/* Hover på indkøbstaske */
+.nav-ikoner a[href="#kurv"]:hover img {
     content: url("../img_ikoner/bagfill.svg");
 }
 
